@@ -15,7 +15,7 @@ const App = () => {
       <BrowserRouter>
       <NavBar/>
         <Routes>
-          <Route path='/' element={<Home/>}></Route>
+          <Route path='/react-gym-website' element={<Home/>}></Route>
           <Route path='/Schedule' element={<SchedulePage/>}></Route>
           <Route path='/About' element={<AboutUsPage/>}></Route>
           <Route path='/Contact' element={<ContactPage/>}></Route>

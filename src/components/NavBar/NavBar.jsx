@@ -32,7 +32,7 @@ const NavBar = () => {
                     <MdClose onClick={showNavbar} />
                 </div>
                 
-                <Link to='/'><p>Home</p></Link>
+                <Link to='/react-gym-website'><p>Home</p></Link>
                 <Link to='/About'><p>About Us</p></Link>
                 <Link to='/Gallery'><p>Gallery</p></Link>
                 <Link to='/Schedule'><p>Schedule</p></Link> 
