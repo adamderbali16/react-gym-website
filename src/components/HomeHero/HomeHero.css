@@ -1,0 +1,91 @@
+.hero{
+    background-image: linear-gradient(var(--overlay), var(--overlay)),url('../../assets/images/background1.png');
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.hero::before{
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 100%;
+    height: 200px;
+    background: #fff;
+    clip-path: polygon(100% 0,0 100%,100% 100%);
+}
+.hero-left{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 50%;
+
+}
+.top-para{
+    color: var(--light);
+}
+
+.hero-left h1{
+    color: var(--primary);
+    font-size: 60px;
+}
+.hero-para{
+    color: var(--text-light);
+}
+.btn {
+    margin-top: 30px;
+    width: 150px;
+    display: inline-block;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: var(--transition);
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 107, 0, 0.3);
+    background-color: var(--primary);
+}
+.btn:active{
+    transform: scale(1.1);
+}
+.hero-bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: var(--light);
+    margin-top: 30px;
+}
+.hero-bottom h2{
+    font-size: 38px;
+}
+.hero-bottom h2 span{
+    color: var(--primary);
+
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.box p{
+    color: var(--text-light);
+}
+@media (max-width: 768px){
+    .hero-left{
+        width: 100%;
+        align-items: center;
+    }
+    .hero::before{
+        display: none;
+    }
+    .hero-para{
+        font-size: 16px;
+    }
+}

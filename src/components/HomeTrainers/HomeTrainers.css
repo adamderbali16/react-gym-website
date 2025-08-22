@@ -1,0 +1,158 @@
+.HomeTrainers{
+    background: var(--dark);
+    height: fit-content;
+}
+.HomeTrainers-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 35px;
+}
+.HomeTrainers-header{
+    color: var(--light);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.HomeTrainers-top-para {
+    position: relative;
+    padding: 20px;
+}
+.HomeTrainers-top-para p{
+    font-size: 22px;
+    position: relative;
+    z-index: 1;
+    color: white;
+}
+.HomeTrainers-top-para img {
+    position: absolute;
+    width: 200px;
+    top: 65%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+}
+
+
+
+.HomeTrainers-header h2{
+    font-size: 50px;
+}
+.HomeTrainers-boxs-contianer{
+    display: flex;
+    gap: 65px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+.HomeTrainers-box{
+    width: 300px;
+    background: transparent;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    transition: var(--transition);
+}
+.HomeTrainers-box:hover{
+    transform: translateY(-8px);
+}
+.HomeTrainers-box::after{
+    content: '';
+    position: absolute;
+    width: 296px;
+    height: 200px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #ff6a00;
+    background: radial-gradient(circle, rgba(255, 106, 0, 1) 0%, rgba(255, 102, 0, 0.99) 60%, rgba(245, 147, 0, 1) 100%);
+    border-radius: 58% 42% 55% 45% / 68% 65% 35% 32% ;
+}
+.HomeTrainers-box img{
+    width: 600px;
+    z-index: 2;
+}
+.trainer-info{
+    width: 100%;
+    height: 150px;
+    background: var(--secondary);
+    position: absolute;
+    z-index: 3;
+    bottom: 0;
+    border-radius: 15px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.trainer-social-links{
+    margin-top: 10px;
+    display: flex;
+    gap: 15px;
+    position: relative;
+}
+.trainer-social-links::after{
+    content: '';
+    position: absolute;
+    width: 50px;
+    height: 5px;
+    border: none;
+    border-radius: 15px;
+    background: var(--primary);
+    top: 140%;
+    left: 33%;
+}
+.trainer-social-links .icon{
+    border: 2px solid var(--primary);
+    padding: 5px;
+    border-radius: 50%;
+    font-size: 26px;
+    cursor: pointer;
+    transition: var(--transition);
+} 
+.trainer-social-links .icon:hover,
+.trainer-social-links .icon:active{
+    background: var(--primary);
+}
+@media (max-width: 768px){
+    .HomeTrainers{
+        height: fit-content;
+    }
+    .HomeTrainers-container{
+        padding: 0;
+    }
+    .HomeTrainers-top-para p{
+        font-size: 12px;
+    }
+    .HomeTrainers-top-para img {
+        width: 100px;
+        top: 58%;
+    }
+    .HomeTrainers-header h2{
+        font-size: 35px;
+        text-align: center;
+    }
+    .HomeTrainers-boxs-contianer{
+        flex-direction: column;
+    }
+    .HomeTrainers-boxs-contianer{
+        margin: 0;
+        gap: 10px;
+    }
+    .HomeTrainers-box{
+        width: 200px;
+        max-width: 320px;
+    }
+    .HomeTrainers-box::after{
+        width: 200px;
+    }
+    .HomeTrainers-box img{
+        width: 400px;
+        z-index: 2;
+    }
+    
+}

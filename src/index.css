@@ -1,0 +1,40 @@
+:root {
+  --primary: #ff6b00;
+  --secondary: #2e2e2e;
+  --light: #ffffff;
+  --dark: #1a1a1a;
+  --gray: #f5f5f5;
+  --text: #333333;
+  --text-light: #666666;
+  --shadow: rgba(0, 0, 0, 0.1);
+  --card-bg: #ffffff;
+  --section-bg: #f9f9f9;
+  --overlay: rgba(0, 0, 0, 0.6);
+  --transition: all 0.3s ease;
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-decoration: none;
+  list-style: none;
+}
+ul {
+  list-style: none;
+}
+
+p,h1,h2,h3 {
+    margin: 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section{
+  height: fit-content;
+}
+a{
+  text-decoration: none;
+}

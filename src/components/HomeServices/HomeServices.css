@@ -1,0 +1,113 @@
+.homeservices-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 120px;
+    margin-bottom: 80px;
+}
+.homeservices-left{
+    flex: 1;
+    width: 90%;
+    height: 500px;
+    
+    
+    position: relative;
+}
+.homeservices-left-container{
+    width: 100%;
+    height: 100%;
+    background-image: url('../../assets/images/background.jpg');
+    background-size: cover;
+    border: 5px solid var(--primary);
+    border-radius: 15px;
+}
+.tag{
+    position: absolute;
+    top: 0;
+    right: -9px;
+    background-color: white;
+    z-index: 5;
+    border-bottom: 5px solid var(--primary);
+    border-left: 5px solid var(--primary);
+    padding: 15px 35px;
+    border-radius:  0  0 0 15px;
+    
+    
+}
+
+.homeservices-right{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-left: 20px;
+}
+.homeservices-right h2{
+    font-size: 55px;
+    margin-bottom: 35px;
+}
+.homeservices-right p{
+    font-size: 18px;
+    color: var(--text);
+}
+.featurs-container{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    
+}
+.featurs-container div{
+    flex: 0 0 40%;
+}
+.featur img{
+    width: 50px;
+}
+.featur{
+        transition: 0.5s;
+}
+.featur:hover{
+    transform: scale(1.1);
+}
+.homeservices-btn {
+    margin-top: 30px;
+    width: 200px;
+    display: inline-block;
+    color: var(--primary);
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: var(--transition);
+    border: 3px solid var(--primary);
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 107, 0, 0.3);
+    background-color: transparent;
+}
+
+@media (max-width: 768px){
+    .homeservices-left{
+        display: none;
+    }
+    .homeservices-right{
+        padding: 0;
+        align-items: center;
+    }
+    .homeservices-right h2{
+        font-size: 35px;
+        margin-bottom: 10px;
+    }
+    .homeservices-right p{
+    font-size: 12px;
+    }
+    .featurs-container{
+        justify-content: center;
+    }
+    .featur img{
+    width: 35px;
+    }
+}

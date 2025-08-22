@@ -1,0 +1,37 @@
+.AboutUs-conainer{
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+.AboutUs-conainer .AboutUs-conainer-top-p{
+    text-align: center;
+    margin-top: 50px;
+}
+
+
+.AboutUs-row{
+    display: flex;
+    align-items: start;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.AboutUs-para{
+    flex: 1;
+    text-align: center;
+}
+.AboutUs-para p{
+    font-size: 18px;
+}
+.AboutUs-pic{
+    flex: 1;
+}
+
+.AboutUs-pic img{
+    width: 100%;
+}
+@media (max-width: 768px){
+    .AboutUs-row{
+        flex-direction: column;
+    }
+}
