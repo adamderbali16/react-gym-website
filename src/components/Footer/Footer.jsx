@@ -62,7 +62,7 @@ const Footer = () => {
                 </div>
             </div>
             <div class="copyright">
-                <p>&copy; 2023 FitZone Gym. All rights reserved.</p>
+                <p>&copy; 2025 FitZone Gym. All rights reserved.</p>
             </div>
         </div>
     </footer>

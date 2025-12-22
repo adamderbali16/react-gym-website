@@ -24,36 +24,71 @@
     border-radius: 15px;
     border: none;
 }
-.SchedulePage-container{
-    height: 80vh;
-    display: flex;
-    align-items: center;
-    justify-content: start;
-    flex-direction: column;
-    gap: 5px;
-    margin-top: 50px;
+/* =======================
+   MAIN CONTENT
+======================= */
+
+.SchedulePage-container {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  margin-top: 50px;
 }
-.SchedulePage-container button{
-    
-    width: 120px;
-    border: none;
-    border-radius: 15px;
-    padding: 10px 20px;
+
+/* =======================
+   DAYS INSIDE CONTENT
+======================= */
+
+.days-content {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
 }
-.days{
-    display: flex;
-    gap: 10px;
-    margin-bottom: 20px;
-    flex-wrap: wrap;
+
+.day-button {
+  width: 120px;
+  padding: 10px 18px;
+  border-radius: 15px;
+  border: 1px solid var(--primary);
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
-.schedule-list{
-    width: 100%;
+
+.day-button:hover {
+  background: var(--primary);
+  color: white;
 }
-.schedule-item{
-    display: flex;
-    justify-content: space-between;
-    width: 100%;
+
+.selected-day-button {
+  background: var(--primary);
+  color: white;
 }
-.selected-day-button{
-    background: var(--primary);
+
+/* =======================
+   SCHEDULE LIST
+======================= */
+
+.schedule-list {
+  width: 100%;
+  max-width: 600px;
+}
+
+.schedule-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.schedule-item-time {
+  font-weight: 500;
+}
+
+.schedule-lesson {
+  font-weight: 600;
+  color: var(--primary);
 }
